@@ -7,7 +7,7 @@ import { test } from 'node:test';
 import { projectSlug } from '../src/handover/sessions.js';
 import { scratch, Transcript } from './support/transcript.js';
 
-const cli = fileURLToPath(new URL('../bin/shiftbook.js', import.meta.url));
+const cli = fileURLToPath(new URL('../cli/shiftbook.js', import.meta.url));
 
 /** A private Claude config folder with some history, so that nothing outside of it can be read or changed. */
 function world(t) {

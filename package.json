@@ -1,17 +1,17 @@
 {
   "name": "shiftbook",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Clear orders for Claude Code with limits and a proof of done that is really run, a bell when it goes in circles, hand-overs to a fresh session, and less waste in the prompt cache.",
   "type": "module",
   "bin": {
-    "shiftbook": "bin/shiftbook.js"
+    "shiftbook": "cli/shiftbook.js"
   },
   "exports": {
     ".": "./src/index.js",
     "./ledger": "./src/ledger/index.js"
   },
   "files": [
-    "bin",
+    "cli",
     "src",
     "hooks",
     "skills",

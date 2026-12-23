@@ -5,7 +5,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { confirmOrder, newDraft } from '../../src/orders/store.js';
 
-const CLI = fileURLToPath(new URL('../../bin/shiftbook.js', import.meta.url));
+const CLI = fileURLToPath(new URL('../../cli/shiftbook.js', import.meta.url));
 
 export function git(cwd, ...args) {
   const run = spawnSync('git', ['-c', 'user.name=t', '-c', 'user.email=t@example.com', '-c', 'core.safecrlf=false', '-c', 'commit.gpgsign=false', ...args], { cwd, encoding: 'utf8' });

@@ -83,7 +83,7 @@ test('the last request is found behind megabytes of later output', (t) => {
   assert.equal(last.id, `msg-${s.session}-main-1`);
 });
 
-const cli = fileURLToPath(new URL('../bin/shiftbook.js', import.meta.url));
+const cli = fileURLToPath(new URL('../cli/shiftbook.js', import.meta.url));
 test('a hook never fails, whatever it is given', (t) => {
   const home = scratch(t);
   const broken = join(home, 'broken.jsonl');

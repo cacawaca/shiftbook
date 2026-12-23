@@ -37,6 +37,6 @@ test('forbidden commands are found inside longer ones, and look-alikes are not',
 test('the agent cannot confirm the order or change its stored copy by a command', (t) => {
   const p = project(t);
   const run = (command) => touchesLimit(order({}), p.root, { tool_name: 'Bash', tool_input: { command } });
-  for (const c of ['shiftbook order accept', 'node x/bin/shiftbook.js order close', 'claude -p "/shiftbook:order accept"', 'sed -i s/a/b/ .shiftbook/orders/x.md', 'echo {} > ~/.claude/shiftbook/orders/x/current.json', 'rm -r ~/.claude/shiftbook/bell/']) assert.ok(run(c), c);
+  for (const c of ['shiftbook order accept', 'node x/cli/shiftbook.js order close', 'claude -p "/shiftbook:order accept"', 'sed -i s/a/b/ .shiftbook/orders/x.md', 'echo {} > ~/.claude/shiftbook/orders/x/current.json', 'rm -r ~/.claude/shiftbook/bell/']) assert.ok(run(c), c);
   for (const c of ['shiftbook order show', 'shiftbook order prove', 'cat .shiftbook/orders/x.md', 'npm test']) assert.equal(run(c), null, c);
 });
