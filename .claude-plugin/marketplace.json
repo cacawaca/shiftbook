@@ -1,0 +1,14 @@
+{
+  "name": "shiftbook",
+  "description": "Clear orders in, proven work out, no paying twice for the same conversation",
+  "owner": {
+    "name": "cacawaca"
+  },
+  "plugins": [
+    {
+      "name": "shiftbook",
+      "source": "./",
+      "description": "Clear orders for Claude Code with limits and a proof of done that is really run, a bell when it goes in circles, hand-overs to a fresh session, and less waste in the prompt cache."
+    }
+  ]
+}

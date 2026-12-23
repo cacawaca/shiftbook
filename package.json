@@ -1,0 +1,45 @@
+{
+  "name": "shiftbook",
+  "version": "0.1.0",
+  "description": "Clear orders for Claude Code with limits and a proof of done that is really run, a bell when it goes in circles, hand-overs to a fresh session, and less waste in the prompt cache.",
+  "type": "module",
+  "bin": {
+    "shiftbook": "bin/shiftbook.js"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./ledger": "./src/ledger/index.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "hooks",
+    "skills",
+    "docs",
+    ".claude-plugin",
+    "README.ru.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "claude-code",
+    "claude-code-plugin",
+    "prompt-caching",
+    "tokens",
+    "cost",
+    "context-window",
+    "handoff",
+    "statusline",
+    "ai-agents",
+    "cli"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cacawaca/shiftbook.git"
+  }
+}
